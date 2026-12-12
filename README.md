@@ -4,7 +4,7 @@ A simple, beginner-friendly **Command-Line Password Manager** written in Python 
 
 ---
 
-## 1. How It Works (Beginner Explanation)
+## 1. How It Works
 
 Think of this program as a **locked diary** (`vault.json`) for your passwords:
 
