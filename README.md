@@ -1,4 +1,4 @@
-# Command-Line Password Manager (Python Lab Exam)
+# Command-Line Password Manager
 
 A simple, beginner-friendly **Command-Line Password Manager** written in Python using only the **standard library** (no external packages required). It stores passwords encrypted in `vault.json`, verifies a master password, and handles file read/write and authentication errors cleanly.
 
